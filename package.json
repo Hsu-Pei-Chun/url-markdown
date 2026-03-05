@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "wrangler pages dev public --compatibility-flags=nodejs_compat",
-    "deploy": "wrangler pages deploy public"
+    "deploy": "wrangler pages deploy"
   },
   "dependencies": {
     "cheerio": "^1.0.0",
