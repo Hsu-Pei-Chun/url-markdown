@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL to Markdown</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>URL to Markdown</h1>
+  <p class="subtitle">輸入文章網址，自動擷取內容並轉換成 Markdown 格式</p>
+
+  <div class="input-group">
+    <input type="url" id="urlInput" placeholder="https://example.com/article" />
+    <button class="convert-btn" id="convertBtn">轉換</button>
+  </div>
+
+  <div id="result" class="hidden">
+    <div class="result-container">
+      <div class="result-header">
+        <h3 id="articleTitle">結果</h3>
+        <div>
+          <span id="copyMsg" class="success-msg hidden">已複製！</span>
+          <button class="copy-btn" id="copyBtn">複製 Markdown</button>
+        </div>
+      </div>
+      <textarea id="markdown" readonly></textarea>
+    </div>
+  </div>
+
+  <div id="loading" class="loading hidden">轉換中...</div>
+  <div id="error" class="error hidden"></div>
+
+  <script src="/script.js"></script>
+</body>
+</html>

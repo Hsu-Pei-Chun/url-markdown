@@ -1,0 +1,19 @@
+{
+  "name": "url-markdown",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wrangler pages dev public --compatibility-flags=nodejs_compat",
+    "deploy": "wrangler pages deploy public"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "linkedom": "^0.18.12",
+    "turndown": "^7.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240925.0",
+    "@types/turndown": "^5.0.5",
+    "typescript": "^5.6.0",
+    "wrangler": "^3.80.0"
+  }
+}
